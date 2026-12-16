@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>P.H Tech Cell · Assistência técnica de celular em Campo Grande</title>
+<meta name="description" content="Assistência técnica de celular no Parque Iracy Coelho Netto, Campo Grande. Troca de tela, vidro, bateria e conector de carga. Nota 4,9 no Google.">
+<meta name="theme-color" content="#121212">
+<meta name="robots" content="noindex">
+<!-- DEPLOY STEP -->
+<meta property="og:title" content="P.H Tech Cell · Celular quebrou? A gente resolve.">
+<meta property="og:image" content="https://luizrenatofrancopc-hash.github.io/phtechcell-modelo/assets/hero-ending.jpg">
+<link rel="icon" href="img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@112,800;112,900&family=DM+Sans:wght@400;500;700&family=Space+Mono:wght@700&display=swap" rel="stylesheet">
+<style>
+/* P.H Tech Cell: laranja e preto do escudo, azul da manta de bancada. */
+:root{--preto:#121212;--grafite:#1C1C1E;--laranja:#F5821F;--laranja2:#FFA24C;--azul:#1B8FD2;--azul-esc:#0E5F8F;--branco:#F6F3EE;--cinza:rgba(246,243,238,.72);--linha:rgba(246,243,238,.14);
+--r:14px;--wrap:1180px;--gut:clamp(16px,4vw,40px);--ease:cubic-bezier(.2,.8,.2,1);--tsh:0 1px 2px rgba(0,0,0,.9),0 4px 18px rgba(0,0,0,.75)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{overflow-x:hidden;overflow-x:clip}
+body{overflow-x:hidden;overflow-x:clip;background:var(--preto);color:var(--branco);font-family:"DM Sans",system-ui,sans-serif;font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}a{color:inherit}
+h1,h2,h3{font-family:Archivo,system-ui,sans-serif;font-stretch:112%;font-weight:900;line-height:.98;letter-spacing:-.01em;text-transform:uppercase}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 var(--gut)}
+.mono{font-family:"Space Mono",monospace;font-size:12px;letter-spacing:.12em;text-transform:uppercase}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+:focus-visible{outline:3px solid var(--laranja2);outline-offset:3px;border-radius:6px}
+.modelo{background:var(--laranja);color:#1a0b00;text-align:center;font-size:14px;font-weight:700;padding:8px var(--gut)}
+.nav{position:sticky;top:0;z-index:50;background:rgba(18,18,18,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--linha)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+.marca{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:Archivo;font-stretch:112%;font-weight:900;text-transform:uppercase;font-size:18px}
+.marca img{width:40px;height:auto;border-radius:8px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 24px;border-radius:999px;font-weight:700;font-size:16px;text-decoration:none;border:0;cursor:pointer;font-family:inherit;text-shadow:none;transition:transform .25s var(--ease),background .25s var(--ease)}
+.btn:hover{transform:translateY(-2px)}
+.btn-lar{background:var(--laranja);color:#1a0b00}.btn-lar:hover{background:var(--laranja2)}
+.btn-lin{color:var(--branco);box-shadow:inset 0 0 0 2px rgba(246,243,238,.5)}.btn-lin:hover{box-shadow:inset 0 0 0 2px var(--branco)}
+.nav .btn{min-height:42px;padding:0 18px;font-size:15px}
+
+/* hero: o vídeo anda com o scroll (sempre, em qualquer tela) */
+.hero{position:relative;height:760vh}
+.stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:var(--preto) center/cover}
+.stage video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .6s var(--ease);transform:translateZ(0)}
+.stage.pronto video{opacity:1}
+.scrim{position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,rgba(10,10,10,.85) 0%,rgba(10,10,10,.55) 40%,rgba(10,10,10,.05) 70%),linear-gradient(0deg,rgba(10,10,10,.6),transparent 35%)}
+.band{position:absolute;left:var(--gut);top:50%;transform:translateY(-45%);width:min(600px,calc(100% - 2*var(--gut)));opacity:0;text-shadow:var(--tsh);pointer-events:none}
+.band.ativo{pointer-events:auto}
+.band .tag{display:inline-block;color:#1a0b00;background:var(--laranja);padding:5px 10px;border-radius:4px;text-shadow:none}
+.band h1{font-size:clamp(44px,6.4vw,96px);margin:16px 0 14px}
+.band h2{font-size:clamp(36px,5vw,72px);margin:16px 0 14px}
+.band em{font-style:normal;color:var(--laranja)}
+.band p{max-width:40ch;color:var(--cinza);font-size:clamp(16px,1.4vw,19px)}
+.w{display:inline-block;white-space:pre;--kc:clamp(0,(var(--k,0) - var(--th,0))*3,1);opacity:var(--kc);transform:translateY(calc((1 - var(--kc))*28px)) skewY(calc((1 - var(--kc))*6deg))}
+.depois{opacity:clamp(0,(var(--k,0) - .5)*2.5,1)}
+.acoes{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.chip{display:inline-flex;gap:8px;align-items:center;background:rgba(18,18,18,.6);border:1px solid var(--linha);border-radius:999px;padding:7px 14px;backdrop-filter:blur(8px);font-weight:700;font-size:14px;text-shadow:none}
+.chip b{color:var(--laranja)}
+.os{position:absolute;right:var(--gut);bottom:26px;display:flex;align-items:center;gap:10px}
+.os .barra{width:140px;height:6px;border-radius:9px;background:rgba(246,243,238,.18);overflow:hidden}
+.os .barra i{display:block;height:100%;background:var(--laranja);transform-origin:0 50%;transform:scaleX(var(--p,0))}
+@media (max-width:720px){.stage video{object-position:50% 50%}.band{top:auto;bottom:90px;transform:none}.band h1{font-size:44px}.band h2{font-size:36px}.os{left:var(--gut);right:auto}}
+
+section{padding:clamp(80px,12vh,130px) 0}
+.rot{color:var(--laranja);display:block;margin-bottom:14px}
+h2.t{font-size:clamp(36px,5vw,68px);max-width:16ch}
+.sub{color:var(--cinza);max-width:56ch;margin-top:16px}
+.rev .r{opacity:0;transform:translateY(24px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
+.rev.in .r{opacity:1;transform:none}
+.rev.in .r:nth-child(2){transition-delay:.08s}.rev.in .r:nth-child(3){transition-delay:.16s}.rev.in .r:nth-child(4){transition-delay:.24s}
+
+/* momento: monte o pedido de orçamento */
+.pedido{background:var(--azul);color:#04121c}
+.pedido .rot{color:#04121c}
+.pedido .grade{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,72px);align-items:start}
+.grupo{margin-top:22px}
+.grupo>span{display:block;font-weight:700;margin-bottom:10px}
+.opcoes{display:flex;flex-wrap:wrap;gap:10px}
+.opcoes button{font:inherit;font-weight:700;font-size:15px;border:2px solid #04121c;background:transparent;color:#04121c;border-radius:999px;padding:10px 16px;cursor:pointer;transition:background .2s var(--ease),color .2s var(--ease),transform .2s var(--ease)}
+.opcoes button:hover{transform:translateY(-2px)}
+.opcoes button[aria-pressed="true"]{background:#04121c;color:var(--branco)}
+.ticket{background:var(--branco);color:#111;border-radius:var(--r);padding:26px;box-shadow:0 20px 50px -25px rgba(0,0,0,.6);position:relative}
+.ticket::before{content:"";position:absolute;left:0;right:0;top:64px;border-top:2px dashed #d6d0c6}
+.ticket .mono{color:var(--azul-esc)}
+.ticket .msg{margin-top:40px;font-size:18px;min-height:84px}
+.ticket .btn{margin-top:18px;width:100%}
+
+/* serviços em lista de ordem de serviço */
+.servicos .lista{list-style:none;margin-top:44px;border-top:1px solid var(--linha);display:grid;grid-template-columns:1fr 1fr;column-gap:40px}
+.servicos li{display:grid;grid-template-columns:58px 1fr;gap:4px 14px;padding:22px 0;border-bottom:1px solid var(--linha)}
+.servicos .n{grid-row:span 2;color:var(--laranja);padding-top:6px}
+.servicos h3{font-size:22px}
+.servicos p{color:var(--cinza);font-size:15px}
+.marcas{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.marcas span{border:1px solid var(--linha);border-radius:999px;padding:8px 16px;font-weight:700}
+
+/* galeria da bancada */
+.bancada .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:40px}
+.bancada figure{border-radius:var(--r);overflow:hidden;aspect-ratio:3/4;background:var(--grafite)}
+.bancada img{width:100%;height:100%;object-fit:cover;transition:transform .6s var(--ease)}
+.bancada figure:hover img{transform:scale(1.05)}
+
+.vozes{background:var(--laranja);color:#1a0b00}
+.vozes .rot{color:#1a0b00}
+.vozes .grade{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:40px}
+.voz{background:#fff;border-radius:var(--r);padding:26px}
+.voz blockquote{font-size:17px}
+.voz cite{display:block;margin-top:16px;font-style:normal;font-weight:700}
+.nota{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}
+.nota strong{font-family:Archivo;font-weight:900;font-size:clamp(60px,8vw,110px);line-height:1}
+
+.visita .grade{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,72px)}
+.dados{list-style:none;display:grid;gap:12px;margin:24px 0}
+.dados li{color:var(--cinza)}.dados b{color:var(--branco)}
+.mapa{border-radius:var(--r);overflow:hidden;min-height:360px;border:1px solid var(--linha)}
+.mapa iframe{width:100%;height:100%;min-height:360px;border:0}
+footer{border-top:1px solid var(--linha);padding:30px 0 100px;color:var(--cinza);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.zap{position:fixed;right:18px;bottom:18px;z-index:60;width:58px;height:58px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 10px 30px -8px rgba(0,0,0,.5)}
+.zap svg{width:30px;height:30px;color:#fff}
+@media (max-width:900px){.pedido .grade,.visita .grade{grid-template-columns:1fr}.servicos .lista{grid-template-columns:1fr}.bancada .grid{grid-template-columns:1fr 1fr}.vozes .grade{grid-template-columns:1fr}.nav .btn span{display:none}}
+</style>
+</head>
+<body>
+<div class="modelo">Modelo de demonstração feito por Luiz Renato · fotos do perfil no Google, a gente troca pelas suas</div>
+<nav class="nav" aria-label="Principal"><div class="wrap">
+  <a class="marca" href="#topo"><img src="img/logo.png" alt="" width="40" height="45">P.H Tech Cell</a>
+  <a class="btn btn-lar" href="https://wa.me/5567981061885?text=Ol%C3%A1!%20Quero%20um%20or%C3%A7amento." target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Z"/></svg><span>Pedir orçamento</span></a>
+</div></nav>
+
+<main id="main">
+<section class="hero" id="topo" aria-label="Da bancada para a sua mão" style="padding:0">
+  <div class="stage">
+    <video muted playsinline preload="none" aria-hidden="true" tabindex="-1"></video>
+    <div class="scrim" aria-hidden="true"></div>
+    <div class="band b1" data-a="0" data-b=".22">
+      <span class="chip">★ <b>4,9</b> no Google · 39 avaliações</span>
+      <h1 class="split">Celular quebrou? <em>A gente resolve.</em></h1>
+      <p class="depois">Assistência técnica no Parque Iracy Coelho Netto, em Campo Grande.</p>
+    </div>
+    <div class="band" data-a=".27" data-b=".48"><span class="mono tag">01 · Diagnóstico</span><h2 class="split">Olho no <em>microscópio.</em></h2><p class="depois">O defeito pequeno que ninguém vê, a gente acha na placa.</p></div>
+    <div class="band" data-a=".53" data-b=".73"><span class="mono tag">02 · Reparo</span><h2 class="split">Tela trincada <em>vira tela nova.</em></h2><p class="depois">Troca de tela, vidro, bateria e conector de carga.</p></div>
+    <div class="band" data-a=".78" data-b="1"><span class="mono tag">03 · Entrega</span><h2 class="split">Antes e depois, <em>com garantia.</em></h2><p class="depois">Peças com garantia e preço justo, como dizem as avaliações.</p>
+      <div class="acoes depois"><a class="btn btn-lar" href="#pedido">Montar meu orçamento</a><a class="btn btn-lin" href="#servicos">Ver serviços</a></div></div>
+    <div class="os" aria-hidden="true"><span class="mono">Ordem de serviço</span><span class="barra"><i></i></span></div>
+  </div>
+</section>
+
+<section class="pedido rev" id="pedido" aria-labelledby="t-ped">
+  <div class="wrap grade">
+    <div>
+      <span class="mono rot r">Orçamento em 10 segundos</span>
+      <h2 id="t-ped" class="t r">Qual o problema do seu celular?</h2>
+      <div class="grupo r"><span>O que aconteceu</span><div class="opcoes" data-campo="problema">
+        <button type="button" aria-pressed="false">Tela quebrada</button><button type="button" aria-pressed="false">Vidro trincado</button><button type="button" aria-pressed="false">Bateria</button><button type="button" aria-pressed="false">Não carrega</button><button type="button" aria-pressed="false">Caiu na água</button><button type="button" aria-pressed="false">Conta Google</button></div></div>
+      <div class="grupo r"><span>Marca</span><div class="opcoes" data-campo="marca">
+        <button type="button" aria-pressed="false">iPhone</button><button type="button" aria-pressed="false">Samsung</button><button type="button" aria-pressed="false">Motorola</button><button type="button" aria-pressed="false">Xiaomi</button><button type="button" aria-pressed="false">Outra</button></div></div>
+    </div>
+    <div class="ticket r" aria-live="polite">
+      <span class="mono">Ordem de serviço · P.H Tech Cell</span>
+      <p class="msg">Escolha o problema e a marca ao lado.</p>
+      <a class="btn btn-lar" id="mandar" href="https://wa.me/5567981061885" target="_blank" rel="noopener">Mandar no WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<section class="servicos rev" id="servicos" aria-labelledby="t-serv">
+  <div class="wrap">
+    <span class="mono rot r">Serviços</span>
+    <h2 id="t-serv" class="t r">Do conector à tela inteira.</h2>
+    <ul class="lista">
+      <li class="r"><span class="n mono">OS 01</span><h3>Troca de módulo</h3><p>Tela inteira nova, com toque e imagem funcionando.</p></li>
+      <li class="r"><span class="n mono">OS 02</span><h3>Troca de vidro</h3><p>Só o vidro trincado, quando a tela por baixo está boa.</p></li>
+      <li class="r"><span class="n mono">OS 03</span><h3>Troca de bateria</h3><p>Pra quando o celular não aguenta mais o dia.</p></li>
+      <li class="r"><span class="n mono">OS 04</span><h3>Conector de carga</h3><p>Não carrega ou só carrega torto? Geralmente é ele.</p></li>
+      <li class="r"><span class="n mono">OS 05</span><h3>Conta Google</h3><p>Ajuda com celular travado na conta.</p></li>
+      <li class="r"><span class="n mono">OS 06</span><h3>Banho químico</h3><p>Primeiro socorro pra celular que caiu na água.</p></li>
+    </ul>
+    <div class="marcas r"><span>Apple</span><span>Samsung</span><span>Motorola</span><span>Xiaomi</span><span>Acessórios</span></div>
+    <p class="sub r">Preço de cada serviço depende do modelo. Consulte pelo WhatsApp.</p>
+  </div>
+</section>
+
+<section class="bancada rev" aria-labelledby="t-ban">
+  <div class="wrap">
+    <span class="mono rot r">Da nossa bancada</span>
+    <h2 id="t-ban" class="t r">Serviço feito aqui.</h2>
+    <div class="grid">
+      <figure class="r"><img src="img/troca-tela.jpg" alt="Tela nova e peças na bancada" loading="lazy"></figure>
+      <figure class="r"><img src="img/conector.jpg" alt="Conector de carga visto no microscópio" loading="lazy"></figure>
+      <figure class="r"><img src="img/android.jpg" alt="Celular Android sendo reparado" loading="lazy"></figure>
+      <figure class="r"><img src="img/cartao.jpg" alt="Celular pronto ao lado dos cartões da loja" loading="lazy"></figure>
+    </div>
+  </div>
+</section>
+
+<section class="vozes rev" aria-labelledby="t-voz">
+  <div class="wrap">
+    <span class="mono rot r">Quem já consertou aqui</span>
+    <div class="nota r"><strong>4,9</strong><h2 id="t-voz" class="t">em 39 avaliações no Google.</h2></div>
+    <div class="grade">
+      <figure class="voz r"><blockquote>Recomendo, loja de qualidade, serviço rápido e preço justo!!</blockquote><cite>Avaliação no Google</cite></figure>
+      <figure class="voz r"><blockquote>Troca rápida, peças com garantia. Meu celular ficou ótimo.</blockquote><cite>Avaliação no Google</cite></figure>
+      <figure class="voz r"><blockquote>Levei o celular da minha sogra pra trocar a tela, o serviço foi de excelência e qualidade, e super rápido.</blockquote><cite>Tiago G.</cite></figure>
+    </div>
+  </div>
+</section>
+
+<section class="visita rev" id="visita" aria-labelledby="t-vis">
+  <div class="wrap grade">
+    <div>
+      <span class="mono rot r">Onde fica</span>
+      <h2 id="t-vis" class="t r">Rua Santa Quitéria, 918.</h2>
+      <ul class="dados r">
+        <li><b>Endereço:</b> Parque Residencial Iracy Coelho Netto, Campo Grande, MS</li>
+        <li><b>Horário:</b> aberto até 19h (confirmar dias)</li>
+        <li><b>WhatsApp:</b> (67) 98106-1885</li>
+        <li><b>Instagram:</b> @p.h_tech_cell</li>
+      </ul>
+      <div class="acoes r"><a class="btn btn-lar" href="https://wa.me/5567981061885" target="_blank" rel="noopener">Chamar no WhatsApp</a><a class="btn btn-lin" href="https://www.google.com/maps/search/?api=1&query=P.H+TECH+CELL+Campo+Grande" target="_blank" rel="noopener">Abrir no mapa</a></div>
+    </div>
+    <div class="mapa r"><iframe title="Mapa da P.H Tech Cell" loading="lazy" src="https://www.google.com/maps?q=R.+Santa+Quit%C3%A9ria,+918,+Campo+Grande+MS&output=embed"></iframe></div>
+  </div>
+</section>
+</main>
+<footer><div class="wrap"><span>© 2026 P.H Tech Cell · Campo Grande, MS</span><span>Modelo feito por Luiz Renato · fotos do Google, só para demonstração</span></div></footer>
+<a class="zap" href="https://wa.me/5567981061885" target="_blank" rel="noopener" aria-label="WhatsApp da P.H Tech Cell"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Z"/></svg></a>
+
+<script>
+(function(){
+var clamp=function(v,a,b){return Math.min(b,Math.max(a,v));},smooth=function(p,a,b){var t=clamp((p-a)/(b-a),0,1);return t*t*(3-2*t);};
+document.querySelectorAll('.split').forEach(function(h){var vis=document.createElement('span');vis.setAttribute('aria-hidden','true');var ws=[];var txt=h.textContent;
+  h.childNodes.forEach(function(no){var em=no.nodeType===1;(no.textContent||'').split(/(\s+)/).forEach(function(t){if(!t)return;if(/^\s+$/.test(t)){vis.appendChild(document.createTextNode(' '));return;}var w=document.createElement(em?'em':'span');w.className='w';w.textContent=t;vis.appendChild(w);ws.push(w);});});
+  ws.forEach(function(w,i){w.style.setProperty('--th',(i/ws.length*.45).toFixed(3));});var sr=document.createElement('span');sr.className='sr';sr.textContent=txt;h.textContent='';h.appendChild(sr);h.appendChild(vis);});
+
+var hero=document.querySelector('.hero'),stage=hero.querySelector('.stage'),video=stage.querySelector('video'),barra=stage.querySelector('.barra');
+var bands=[].slice.call(stage.querySelectorAll('.band')).map(function(el){return{el:el,a:+el.dataset.a,b:+el.dataset.b,op:-1,k:-1};});
+var target=0,shown=0,raf=null,last=0,loadK=0,lastP=-1,busy=false,pend=null;
+function prog(){var r=hero.getBoundingClientRect(),g=hero.offsetHeight-innerHeight;return g>0?clamp(-r.top/g,0,1):0;}
+function seek(t){if(!video.duration)return;if(busy){pend=t;return;}busy=true;video.currentTime=t;}
+video.addEventListener('seeked',function(){busy=false;if(pend!==null){var t=pend;pend=null;seek(t);}});
+video.addEventListener('error',function(){busy=false;pend=null;});
+function render(p){bands.forEach(function(b,i){var f=Math.min(.02,(b.b-b.a)/3);var op=(i===0?1:smooth(p,b.a,b.a+f))*(i===bands.length-1?1:1-smooth(p,b.b-f,b.b));if(i>0&&p<b.a)op=0;
+  var k=clamp((p-b.a)/Math.min(.03,(b.b-b.a)*.35),0,1);if(i===0)k=Math.max(k,loadK);op=Math.round(op*100)/100;
+  if(op!==b.op){b.op=op;b.el.style.opacity=op;b.el.classList.toggle('ativo',op>.5);}
+  if(Math.abs(k-b.k)>.008||(k===1&&b.k!==1)||(k===0&&b.k!==0)){b.k=k;b.el.style.setProperty('--k',k.toFixed(3));}});
+  var pp=Math.round(p*200)/200;if(pp!==lastP){lastP=pp;barra.style.setProperty('--p',pp);}}
+function tick(now){var dt=Math.min(100,now-(last||now));last=now;shown+=(target-shown)*(1-Math.pow(1-.15,dt/16.667));
+  if(Math.abs(target-shown)<.0005){shown=target;raf=null;last=0;}else raf=requestAnimationFrame(tick);
+  if(video.duration)seek(shown*(video.duration-.05));render(shown);}
+function onScroll(){target=prog();if(raf===null)raf=requestAnimationFrame(tick);}
+addEventListener('scroll',onScroll,{passive:true});
+stage.style.backgroundImage="url('assets/hero-poster.jpg')";
+fetch('assets/hero-scrub.mp4').then(function(r){return r.blob();}).then(function(b){video.src=URL.createObjectURL(b);video.load();video.addEventListener('canplay',function(){seek(prog()*(video.duration-.05));stage.classList.add('pronto');},{once:true});}).catch(function(){});
+(function(){var t0=performance.now();(function f(n){loadK=clamp((n-t0)/900,0,1);render(shown);if(loadK<1)requestAnimationFrame(f);})(t0);})();
+shown=target=prog();render(shown);
+
+var revs=document.querySelectorAll('.rev');
+if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.12});revs.forEach(function(r){io.observe(r);});}else revs.forEach(function(r){r.classList.add('in');});
+
+/* orçamento: monta a mensagem do WhatsApp com o que a pessoa escolheu */
+var escolha={},msg=document.querySelector('.ticket .msg'),bt=document.getElementById('mandar');
+document.querySelectorAll('.opcoes').forEach(function(g){g.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;g.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-pressed','false');});b.setAttribute('aria-pressed','true');escolha[g.dataset.campo]=b.textContent;
+  var t='Olá! Quero um orçamento: '+(escolha.problema||'problema a definir').toLowerCase()+(escolha.marca?' no meu '+escolha.marca:'')+'.';msg.textContent='"'+t+'"';bt.href='https://wa.me/5567981061885?text='+encodeURIComponent(t);});});
+})();
+</script>
+</body>
+</html>
